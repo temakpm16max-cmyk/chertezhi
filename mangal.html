@@ -1,0 +1,252 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Складной мангал-чемодан: чертежи и сборка</title>
+<meta name="description" content="Мангал складывается в плоский чемодан с ручкой. Чертежи, список покупок и сборка в 7 шагов в одном PDF, 999 ₽">
+<meta name="theme-color" content="#070C1F">
+<style>/* Оформление страницы продукта: то же, что у страницы шкафа. Добавки для мангала лежат в page_html.py */
+:root{--bg:#070C1F;--ink:#0E1A40;--blue:#1E3FD0;--blue2:#3A5BFF;--yellow:#FFD21F;--tile:#E9EEFF;--text:#F2F5FF;--mut:#9AA7D6;--soft:#C9D3FF;--card:rgba(255,255,255,.06);--stroke:rgba(255,255,255,.12);--r:28px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{font-family:"Segoe UI",system-ui,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3,.num{font-family:Bahnschrift,"Segoe UI",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em}
+h1{font-size:clamp(42px,5.3vw,78px);line-height:.96;font-stretch:75%}
+h2{font-size:clamp(36px,5vw,68px);line-height:1;font-stretch:75%}
+h1 span,h2 span{color:var(--yellow);white-space:nowrap}
+.mut{color:var(--mut)}
+section{padding:110px 0;position:relative}
+.glow{position:absolute;inset:0;pointer-events:none;z-index:0;background:radial-gradient(900px 600px at 85% -5%,rgba(58,91,255,.45),transparent 60%),radial-gradient(700px 500px at -5% 40%,rgba(30,63,208,.3),transparent 60%)}
+.grid-bg{position:absolute;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);background-size:80px 80px;-webkit-mask-image:radial-gradient(ellipse at 70% 20%,#000,transparent 70%);mask-image:radial-gradient(ellipse at 70% 20%,#000,transparent 70%)}
+.wrap{position:relative;z-index:1}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(7,12,31,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--stroke)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Bahnschrift,sans-serif;font-weight:700;font-size:20px;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 32px;border-radius:999px;background:var(--yellow);color:var(--ink);font-weight:700;font-size:18px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -10px rgba(255,210,31,.55)}
+.btn:active{transform:scale(.98)}
+.btn.sm{padding:11px 22px;font-size:16px}
+.btn.ghost{background:var(--card);color:var(--text);border:1px solid var(--stroke);font-weight:600}
+.btn.ghost:hover{box-shadow:none;background:rgba(255,255,255,.1)}
+.pill{display:inline-flex;padding:10px 22px;border-radius:999px;background:var(--card);border:1px solid var(--stroke);font-size:17px;color:var(--text)}
+.pill.y{background:var(--yellow);color:var(--ink);border-color:var(--yellow);font-weight:700}
+/* hero */
+.hero{padding:70px 0 100px}
+.hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero p.sub{font-size:23px;line-height:1.45;color:var(--soft);max-width:560px;margin:30px 0 38px}
+.cta-row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.cta-row .price{font-family:Bahnschrift,sans-serif;font-size:22px;color:var(--mut)}
+.stage{position:relative}
+.tile{background:var(--tile);border-radius:40px;position:relative;overflow:hidden;box-shadow:0 60px 120px -50px rgba(30,63,208,.9)}
+.tile img{width:100%;height:100%;object-fit:cover}
+.stage .tile{aspect-ratio:3/2}
+.stage .tile img{position:absolute;inset:0;transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.stage .tile img.off{opacity:0;transform:scale(.96)}
+.seg{display:inline-flex;margin-top:22px;padding:6px;border-radius:999px;background:var(--card);border:1px solid var(--stroke)}
+.seg button{border:0;background:transparent;color:var(--soft);font:600 17px "Segoe UI",sans-serif;padding:11px 28px;border-radius:999px;cursor:pointer;transition:all .3s}
+.seg button.on{background:var(--yellow);color:var(--ink)}
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+.card{background:var(--card);border:1px solid var(--stroke);border-radius:var(--r);padding:30px 32px}
+.card.y{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.card.b{background:var(--blue);border-color:var(--blue2)}
+.fact{display:flex;flex-direction:column;gap:36px}
+.fact .num{font-size:clamp(34px,3.6vw,52px);line-height:1;white-space:nowrap}
+.fact p{font-size:18px;line-height:1.35;color:var(--soft)}
+.card.y p{color:var(--ink)}
+/* two column blocks */
+.head{max-width:760px;margin-bottom:56px}
+.head p{font-size:21px;color:var(--soft);margin-top:20px;max-width:620px}
+.arch{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.arch .tile{aspect-ratio:3/2}
+.items{display:flex;flex-direction:column;gap:14px}
+.item{display:flex;gap:22px;align-items:center;padding:20px 26px;background:var(--card);border:1px solid var(--stroke);border-radius:22px}
+.dot{width:52px;height:52px;border-radius:50%;background:var(--yellow);color:var(--ink);display:flex;align-items:center;justify-content:center;font-family:Bahnschrift,sans-serif;font-weight:700;font-size:26px;flex:none}
+.item h3{font-size:26px;margin-bottom:2px}
+.item p{font-size:17px;line-height:1.35;color:var(--mut)}
+/* inside */
+.inside{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0}
+.chips .pill i{font-style:normal;font-family:Bahnschrift,sans-serif;color:var(--yellow);font-weight:700;margin-right:10px}
+.sheets{position:relative;height:620px}
+.sheets img{position:absolute;height:480px;width:auto;border-radius:14px;background:#fff;box-shadow:0 40px 80px -20px rgba(0,0,0,.7);border:1px solid var(--stroke)}
+.sheets img:nth-child(1){left:0;top:60px;transform:rotate(-6deg)}
+.sheets img:nth-child(2){left:130px;top:0;transform:rotate(1deg);z-index:2}
+.sheets img:nth-child(3){left:260px;top:70px;transform:rotate(6deg)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step{display:flex;flex-direction:column;gap:26px;padding:24px 26px;border-radius:24px;background:var(--card);border:1px solid var(--stroke);min-height:170px;justify-content:space-between}
+.step .num{font-size:50px;line-height:1;color:var(--yellow)}
+.step h3{font-size:22px;line-height:1.2;font-weight:600}
+.check{margin-top:24px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.check .num{font-size:36px;color:var(--ink)}
+.check p{font-size:20px;line-height:1.4;color:var(--ink);flex:1;min-width:260px}
+/* money */
+.money{display:grid;grid-template-columns:1.2fr 1fr;gap:56px}
+.bar{display:grid;grid-template-columns:230px 1fr 130px;gap:18px;align-items:center;margin-bottom:22px;font-size:19px}
+.track{height:36px;border-radius:999px;background:rgba(255,255,255,.07);overflow:hidden}
+.fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--blue2));transform-origin:left;transform:scaleX(0);transition:transform 1.3s cubic-bezier(.16,1,.3,1)}
+.in .fill{transform:scaleX(1)}
+.bar b{font-family:Bahnschrift,sans-serif;font-size:24px;text-align:right}
+.total{margin-top:26px;padding-top:24px;border-top:1px solid var(--stroke);display:flex;align-items:baseline;gap:20px;flex-wrap:wrap}
+.total .num{font-size:clamp(54px,6vw,92px);line-height:1;color:var(--yellow)}
+.small{font-size:16px;color:var(--mut);margin-top:12px}
+.chips.t .pill{font-size:19px}
+/* faq */
+.faq{max-width:860px}
+details{border-bottom:1px solid var(--stroke);padding:24px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;font-family:Bahnschrift,sans-serif;font-size:26px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--yellow);font-size:32px;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:14px;font-size:19px;color:var(--soft);max-width:720px}
+/* final */
+.final{padding-bottom:70px}
+.final .box{border-radius:44px;background:linear-gradient(135deg,var(--blue) 0%,#14289A 100%);border:1px solid var(--blue2);padding:70px 64px;display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;overflow:hidden}
+.final .price{font-family:Bahnschrift,sans-serif;font-weight:700;font-size:clamp(80px,10vw,150px);line-height:1;color:var(--yellow);margin:22px 0 28px}
+.final .price small{display:block;margin:10px 0 0;white-space:nowrap;font-size:.24em;color:#DFE6FF;font-weight:600;letter-spacing:0}
+.final .tile{box-shadow:none;border-radius:32px}
+.final .tile img{aspect-ratio:3/2;height:auto}
+.final ul{list-style:none;margin:24px 0 34px;display:grid;gap:10px;font-size:19px;color:#DFE6FF}
+.final li::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--yellow);margin-right:14px}
+footer{padding:36px 0 110px;color:var(--mut);font-size:16px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.sticky{display:none}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);filter:blur(8px);transition:opacity 1s cubic-bezier(.16,1,.3,1),transform 1s cubic-bezier(.16,1,.3,1),filter 1s cubic-bezier(.16,1,.3,1)}
+.rv.in{opacity:1;transform:none;filter:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}.fill{transform:none;transition:none}html{scroll-behavior:auto}.stage .tile img{transition:none}}
+@media (max-width:980px){
+ section{padding:72px 0}
+ .hero{padding:40px 0 70px}
+ .hero .wrap,.arch,.inside,.money,.final .box{grid-template-columns:1fr}
+ .facts{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .sheets{height:auto;display:flex;gap:14px;overflow-x:auto;padding:10px 4px 30px;scroll-snap-type:x mandatory}
+ .sheets img{position:static;transform:none!important;height:420px;flex:none;scroll-snap-align:center}
+ .bar{grid-template-columns:1fr 100px;gap:8px 14px}
+ .bar .track{grid-column:1/3;grid-row:2}
+ .final .box{padding:40px 26px}
+ .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(7,12,31,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--stroke);align-items:center;justify-content:space-between;gap:14px;transform:translateY(110%);transition:transform .5s cubic-bezier(.16,1,.3,1)}
+ .sticky.show{transform:none}
+ .sticky b{font-family:Bahnschrift,sans-serif;font-size:26px;color:var(--yellow)}
+ nav .btn{display:none}
+}
+@media (max-width:560px){.facts{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.wrap{padding:0 20px}.summary,summary{font-size:22px}}
+
+.stage .tile{aspect-ratio:4/3}
+.arch .tile{aspect-ratio:4/3}
+.folds{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.fold .tile{aspect-ratio:3/2;border-radius:24px;box-shadow:none}
+.fold .dot{position:absolute;left:14px;top:14px;width:44px;height:44px;font-size:22px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.fold p{margin-top:14px;font-size:17px;line-height:1.4;color:var(--soft)}
+.fold p b{color:var(--yellow);font-family:Bahnschrift,sans-serif;font-size:21px;margin-right:8px}
+.item .dot{font-size:24px}
+.money .tile{aspect-ratio:3/2;box-shadow:none;border-radius:28px;margin-bottom:26px}
+.note{font-size:19px;line-height:1.5;color:var(--soft);max-width:520px;margin-top:18px}
+.final .tile img{aspect-ratio:4/3}
+@media (max-width:980px){.folds{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.folds{grid-template-columns:1fr}}
+</style></head><body>
+<nav><div class="wrap"><span class="logo">Чертежи и сборка</span><a class="btn sm cta" href="https://muzhikstroit.payform.ru/?do=pay&products[0][name]=%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BC%D0%B0%D0%BD%D0%B3%D0%B0%D0%BB-%D1%87%D0%B5%D0%BC%D0%BE%D0%B4%D0%B0%D0%BD%3A%20%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B6%D0%B8%20%D0%B8%20%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%2C%20PDF&products[0][price]=999&products[0][quantity]=1">Получить за 999 ₽</a></div></nav>
+
+<header class="hero"><div class="glow"></div><div class="grid-bg"></div>
+ <div class="wrap">
+  <div>
+   <span class="pill y">PDF · 20 страниц</span>
+   <h1 style="margin-top:28px">Мангал, который <span>складывается</span> в чемодан</h1>
+   <p class="sub">Сделай сам из листа, уголка и трубы. Чертежи, список покупок и 7 шагов сборки в одном файле</p>
+   <div class="cta-row"><a class="btn cta" href="https://muzhikstroit.payform.ru/?do=pay&products[0][name]=%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BC%D0%B0%D0%BD%D0%B3%D0%B0%D0%BB-%D1%87%D0%B5%D0%BC%D0%BE%D0%B4%D0%B0%D0%BD%3A%20%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B6%D0%B8%20%D0%B8%20%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%2C%20PDF&products[0][price]=999&products[0][quantity]=1">Получить за 999 ₽</a><a class="btn ghost" href="#inside">Что внутри</a></div>
+  </div>
+  <div class="stage">
+   <div class="tile"><img id="imgOpen" src="mangal-ugli-shashlyk.jpg" alt="Мангал разложен"><img id="imgClosed" class="off" src="mangal-v-ruke.jpg" alt="Мангал сложен"></div>
+   <div class="seg" role="tablist"><button class="on" data-s="open">Разложен</button><button data-s="closed">Сложен</button></div>
+  </div>
+ </div>
+</header>
+
+<section style="padding-top:20px"><div class="wrap">
+ <div class="head rv"><h2>Чемодан, который становится <span>мангалом</span></h2><p>Сложенный занимает 500 x 300 x 65 мм и носится за ручку. Разложенный - жаровня на 7 шампуров</p></div>
+ <div class="facts"><div class="card fact  rv"><div class="num">500 x 300</div><p>мм жаровня, глубина 180 мм, 7 шампуров</p></div><div class="card fact y rv"><div class="num">65 мм</div><p>толщина сложенного чемодана 500 x 300 мм</p></div><div class="card fact  rv"><div class="num">13 кг</div><p>с листом 3 мм, 10 кг с листом 2 мм, по расчёту</p></div><div class="card fact b rv"><div class="num">416 мм</div><p>высота, со съёмными удлинителями ножек 666 мм</p></div></div>
+</div></section>
+
+<section><div class="glow"></div><div class="wrap">
+ <div class="head rv"><h2>Раскладывается <span>без инструмента</span></h2></div>
+ <div class="folds"><div class="fold rv"><div class="tile"><img src="mangal-fold_1_closed.jpg" alt="Сложен" loading="lazy"><div class="dot">1</div></div><p><b>Сложен</b>Длинные стенки закрыты как крышка, их держат четыре барашка</p></div><div class="fold rv"><div class="tile"><img src="mangal-fold_2_bottom.jpg" alt="Вид снизу" loading="lazy"><div class="dot">2</div></div><p><b>Вид снизу</b>Рамки ножек сложены навстречу, их держит поворотная пластина</p></div><div class="fold rv"><div class="tile"><img src="mangal-fold_3_legs.jpg" alt="Ножки" loading="lazy"><div class="dot">3</div></div><p><b>Ножки</b>Повернул пластину, откинул обе рамки</p></div><div class="fold rv"><div class="tile"><img src="mangal-fold_4_walls.jpg" alt="Стенки" loading="lazy"><div class="dot">4</div></div><p><b>Стенки</b>Выкрутил барашки, открыл стенки. Внутри лежат торцевые</p></div><div class="fold rv"><div class="tile"><img src="mangal-fold_5_ready.jpg" alt="Торцы" loading="lazy"><div class="dot">5</div></div><p><b>Торцы</b>Поставил торцевые стенки на борт, притянул теми же барашками</p></div><div class="fold rv"><div class="tile"><img src="mangal-fold_6_inside.jpg" alt="Готов" loading="lazy"><div class="dot">6</div></div><p><b>Готов</b>Жаровня 500 x 300 мм, глубина 180 мм</p></div></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head rv"><h2>Как он <span>устроен</span></h2></div>
+ <div class="arch">
+  <div class="tile rv"><img src="mangal-sverhu.jpg" alt="Мангал, вид сверху" loading="lazy"></div>
+  <div class="items"><div class="item rv"><div class="dot">1</div><div><h3>Поддон</h3><p>Дно из листа, борт из уголка. Гнуть ничего не надо</p></div></div><div class="item rv"><div class="dot">2</div><div><h3>Две длинные стенки</h3><p>Стоят на гаражных петлях и закрываются внутрь как крышка</p></div></div><div class="item rv"><div class="dot">3</div><div><h3>Две торцевые стенки</h3><p>Съёмные. В дороге лежат внутри поддона под крышкой</p></div></div><div class="item rv"><div class="dot">4</div><div><h3>Четыре барашка</h3><p>Работают дважды: держат углы разложенного мангала и крышку сложенного</p></div></div><div class="item rv"><div class="dot">5</div><div><h3>Ножки</h3><p>Две рамки из профильной трубы складываются под дно</p></div></div></div>
+ </div>
+</div></section>
+
+<section id="inside"><div class="glow"></div><div class="wrap">
+ <div class="inside">
+  <div class="rv">
+   <h2>Что <span>внутри</span> файла</h2>
+   <div class="chips"><span class="pill"><i>1</i>Как он раскладывается</span><span class="pill"><i>2</i>Что купить</span><span class="pill"><i>3</i>Инструмент</span><span class="pill"><i>4</i>Детали</span><span class="pill"><i>5</i>Сборка по шагам</span><span class="pill"><i>6</i>Как варить и сверлить</span><span class="pill"><i>7</i>Удлинители ножек, по желанию</span><span class="pill"><i>8</i>Смета</span></div>
+   <p class="mut" style="font-size:19px;max-width:520px">У каждой детали своя буква. Она одна и та же в таблице, на чертежах и в шагах сборки. 10 деталей, 5 чертежей, смета на 8 позиций</p>
+  </div>
+  <div class="sheets rv"><img src="mangal-sheet3.jpg" alt="Страница инструкции" loading="lazy"><img src="mangal-sheet7.jpg" alt="Страница инструкции" loading="lazy"><img src="mangal-sheet14.jpg" alt="Страница инструкции" loading="lazy"></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head rv"><h2>Сборка в <span>7 шагов</span></h2></div>
+ <div class="arch">
+  <div class="tile rv"><img src="mangal-v-garazhe.jpg" alt="Мангал на верстаке в гараже" loading="lazy"></div>
+  <div class="items"><div class="item rv"><div class="dot">7</div><div><h3>шагов сборки</h3><p>После каждого шага проверка с цифрами: что измерить и сколько должно получиться</p></div></div><div class="item rv"><div class="dot">0</div><div><h3>гибки</h3><p>Борт сделан из уголка, а не гнётся из листа. Листогиб не нужен</p></div></div><div class="item rv"><div class="dot">9</div><div><h3>советов по сварке</h3><p>Варить нужно. В файле написано, как варить тонкий лист, чтобы его не повело</p></div></div><div class="item rv"><div class="dot">5</div><div><h3>чертежей с размерами</h3><p>Каждая деталь с размерами и своей буквой</p></div></div></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head rv"><h2>Материалы около <span>3 100 ₽</span></h2></div>
+ <div class="money rv">
+  <div>
+   <div class="total" style="border:0;margin:0;padding:0"><div class="num">3 147 ₽</div><span class="mut">итого по смете</span></div>
+   <p class="note">Лист, уголок, профильная труба, четыре петли, барашки и ручка. В файле написано, сколько чего брать и почём</p>
+   <div class="small">Цены на 10 октября 2026, металлобазы и интернет-магазины, розница. В твоём городе будет иначе, это ориентир</div>
+  </div>
+  <div><div class="tile"><img src="mangal-materialy.jpg" alt="Заготовки для мангала на верстаке" loading="lazy"></div>
+   <h3 style="font-size:28px;margin-bottom:18px">Инструмент</h3><div class="chips t" style="margin:0"><span class="pill">Болгарка</span><span class="pill">Сварочный инвертор</span><span class="pill">Электроды 2,5 или 3 мм</span><span class="pill">Дрель</span><span class="pill">Свёрла 6,5 - 12 мм</span><span class="pill">Струбцины</span><span class="pill">Рулетка и угольник</span><span class="pill">Щётка по металлу</span></div></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head rv"><h2>Частые <span>вопросы</span></h2></div>
+ <div class="faq"><details class='rv'><summary>Нужна ли сварка?</summary><p>Да. Варятся поддон, петли, рамки ножек и гайки под барашки. В файле 9 советов, как варить тонкий лист, чтобы его не повело. Подойдёт обычный инвертор и электроды 2,5 или 3 мм</p></details><details class='rv'><summary>Нужен ли листогиб?</summary><p>Нет. Борт сделан из уголка, лист режется болгаркой на прямоугольники</p></details><details class='rv'><summary>Сколько стоят материалы?</summary><p>Около 3 100 ₽ по ценам на 10 октября 2026, это металлобазы и интернет-магазины, розница. В твоём городе цены будут другими, смета в файле это ориентир</p></details><details class='rv'><summary>Какой брать лист?</summary><p>В инструкции лист 3 мм: мангал весит около 13 кг и дольше не прогорает. Можно взять 2 мм, тогда он весит около 10 кг. Размеры деталей те же</p></details><details class='rv'><summary>В каком виде файл?</summary><p>PDF, 20 страниц. Открывается на телефоне и на компьютере, чертежи можно приближать</p></details><details class='rv'><summary>А если что-то непонятно по ходу сборки?</summary><p>Напиши автору в Telegram: @artem_wn</p></details></div>
+</div></section>
+
+<section class="final"><div class="wrap">
+ <div class="box rv">
+  <div>
+   <h2>Забирай <span style="color:#fff">файл</span></h2>
+   <div class="price">999 ₽<small>PDF, 20 стр.</small></div>
+   <ul><li>Чертежи с размерами</li><li>Список покупок со сметой</li><li>7 шагов сборки с проверками</li></ul>
+   <a class="btn cta" href="https://muzhikstroit.payform.ru/?do=pay&products[0][name]=%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BC%D0%B0%D0%BD%D0%B3%D0%B0%D0%BB-%D1%87%D0%B5%D0%BC%D0%BE%D0%B4%D0%B0%D0%BD%3A%20%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B6%D0%B8%20%D0%B8%20%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%2C%20PDF&products[0][price]=999&products[0][quantity]=1">Получить за 999 ₽</a>
+  </div>
+  <div class="tile"><img src="mangal-vo-dvore.jpg" alt="Мангал во дворе" loading="lazy"></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><span>Складной мангал-чемодан</span><a href="https://t.me/artem_wn">Вопросы по сборке: @artem_wn</a></div></footer>
+
+<div class="sticky" id="sticky"><b>999 ₽</b><a class="btn sm cta" href="https://muzhikstroit.payform.ru/?do=pay&products[0][name]=%D0%A1%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BC%D0%B0%D0%BD%D0%B3%D0%B0%D0%BB-%D1%87%D0%B5%D0%BC%D0%BE%D0%B4%D0%B0%D0%BD%3A%20%D1%87%D0%B5%D1%80%D1%82%D0%B5%D0%B6%D0%B8%20%D0%B8%20%D1%81%D0%B1%D0%BE%D1%80%D0%BA%D0%B0%2C%20PDF&products[0][price]=999&products[0][quantity]=1">Получить файл</a></div>
+
+<script>
+(function(){
+ var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+ document.querySelectorAll('.rv,.money').forEach(function(el){io.observe(el)});
+ var o=document.getElementById('imgOpen'),c=document.getElementById('imgClosed'),b=document.querySelectorAll('.seg button');
+ b.forEach(function(x){x.addEventListener('click',function(){var open=x.dataset.s==='open';o.classList.toggle('off',!open);c.classList.toggle('off',open);b.forEach(function(y){y.classList.toggle('on',y===x)})})});
+ var st=document.getElementById('sticky'),h=document.querySelector('.hero'),f=document.querySelector('.final');
+ function s(){var hb=h.getBoundingClientRect().bottom,fr=f.getBoundingClientRect();st.classList.toggle('show',hb<0&&fr.top>window.innerHeight*.6)}
+ window.addEventListener('scroll',s,{passive:true});s();
+})();
+</script>
+<div style="background:#050916;border-top:1px solid rgba(255,255,255,.12);padding:22px 16px;text-align:center;font:15px/1.7 'Segoe UI',Arial,sans-serif;color:#9AA7D6"><a href="oferta.html" style="color:#C9D3FF;margin:0 10px">Публичная оферта</a><a href="politika.html" style="color:#C9D3FF;margin:0 10px">Политика конфиденциальности</a><a href="kontakty.html" style="color:#C9D3FF;margin:0 10px">Контакты и реквизиты</a><div>Продавец: самозанятый Игнатьев Роман Сергеевич, ИНН 560706170863</div></div></body></html>
